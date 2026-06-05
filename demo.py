@@ -8,7 +8,7 @@ def guessing_game():
     while True:
         try:
             # Ask the user for a guess
-            guess = int(input("Enter your guess (between 1 and 100): "))
+            
             attempts += 1
             
             if guess < secret_number:
